@@ -596,4 +596,7 @@ local function updateUI()
     animateToggle(CFG.AntiAfk, AntiToggle, AntiCircle)
 end
 
-DiveBtn.MouseButton1Click:Connect(function() CFG.Ativo = not CFG.Ativo up
+DiveBtn.MouseButton1Click:Connect(function() CFG.Ativo = not CFG.Ativo DiveBtn.MouseButton1Click:Connect(function() CFG.Ativo = not CFG.Ativo updateUI() end)
+CatchBtn.MouseButton1Click:Connect(function() CFG.AutoCatch = not CFG.AutoCatch updateUI() end)
+ESPBtn.MouseButton1Click:Connect(function() CFG.ESP = not CFG.ESP updateUI() end)
+AntiBtn.MouseButton1Click:Connect(function() CFG.AntiAfk = not CFG.AntiAfk updateUI() end)
